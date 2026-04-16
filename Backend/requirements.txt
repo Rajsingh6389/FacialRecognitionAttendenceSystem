@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+mysql-connector-python
+opencv-contrib-python
+numpy
+pillow
+python-dotenv

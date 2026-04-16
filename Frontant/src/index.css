@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Default Blue Theme */
+  --primary: 37 99 235; /* blue-600 */
+  --primary-hover: 29 78 216; /* blue-700 */
+  --primary-soft: 239 246 255; /* blue-50 */
+  --primary-border: 219 234 254; /* blue-100 */
+  --bg-main: 248 250 252; /* slate-50 */
+}
+
+.theme-emerald {
+  --primary: 5 150 105; /* emerald-600 */
+  --primary-hover: 4 120 87; /* emerald-700 */
+  --primary-soft: 236 253 245; /* emerald-50 */
+  --primary-border: 209 250 229; /* emerald-100 */
+}
+
+.theme-rose {
+  --primary: 225 29 72; /* rose-600 */
+  --primary-hover: 190 18 60; /* rose-700 */
+  --primary-soft: 255 241 242; /* rose-50 */
+  --primary-border: 255 228 230; /* rose-100 */
+}
+
+.theme-amber {
+  --primary: 217 119 6; /* amber-600 */
+  --primary-hover: 180 83 9; /* amber-700 */
+  --primary-soft: 255 251 235; /* amber-50 */
+  --primary-border: 254 243 199; /* amber-100 */
+}
+
+.theme-slate {
+  --primary: 71 85 105; /* slate-600 */
+  --primary-hover: 51 65 85; /* slate-700 */
+  --primary-soft: 248 250 252; /* slate-50 */
+  --primary-border: 241 245 249; /* slate-100 */
+}
+
+.theme-purple {
+  --primary: 147 51 234; /* purple-600 */
+  --primary-hover: 126 34 206; /* purple-700 */
+  --primary-soft: 250 245 255; /* purple-50 */
+  --primary-border: 243 232 255; /* purple-100 */
+}
+
+.theme-midnight {
+  --primary: 15 23 42; /* slate-900 */
+  --primary-hover: 2 6 23; /* slate-950 */
+  --primary-soft: 241 245 249; /* slate-100 */
+  --primary-border: 226 232 240; /* slate-200 */
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: rgb(var(--bg-main));
+}
+
+/* Custom Utilities for Dynamic Themes */
+@layer utilities {
+  .text-primary { color: rgb(var(--primary)); }
+  .bg-primary { background-color: rgb(var(--primary)); }
+  .border-primary { border-color: rgb(var(--primary)); }
+  .bg-primary-soft { background-color: rgb(var(--primary-soft)); }
+  .border-primary-soft { border-color: rgb(var(--primary-border)); }
+  .hover\:bg-primary-hover:hover { background-color: rgb(var(--primary-hover)); }
+}
